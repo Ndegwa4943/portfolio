@@ -1,0 +1,274 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Writing — Faith Ndegwa</title>
+  <meta name="description" content="Faith Ndegwa writes about technology, artificial intelligence, philosophy, design, and intentional living. Writing is how she discovers what she thinks.">
+  <meta property="og:title" content="Writing — Faith Ndegwa">
+  <meta property="og:description" content="Writing is how I discover what I think.">
+  <meta property="og:type" content="website">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,500;0,600;1,400;1,500&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <!-- ====================================================
+       NAV
+  ===================================================== -->
+  <nav class="nav" id="nav" role="navigation" aria-label="Primary navigation">
+    <div class="container">
+      <div class="nav__inner">
+        <a href="index.html" class="nav__logo" aria-label="Faith Ndegwa — home">Faith Ndegwa</a>
+        <ul class="nav__links" id="nav-menu" role="menubar">
+          <li role="none"><a href="about.html"    class="nav__link" role="menuitem">About</a></li>
+          <li role="none"><a href="projects.html" class="nav__link" role="menuitem">Projects</a></li>
+          <li role="none"><a href="writing.html"  class="nav__link" role="menuitem">Writing</a></li>
+          <li role="none"><a href="now.html"      class="nav__link" role="menuitem">Now</a></li>
+          <li role="none"><a href="quotes.html"   class="nav__link" role="menuitem">Quotes</a></li>
+          <li role="none"><a href="contact.html"  class="nav__link" role="menuitem">Contact</a></li>
+        </ul>
+        <button class="nav__burger" id="nav-burger" aria-label="Open menu" aria-expanded="false" aria-controls="nav-menu">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </div>
+  </nav>
+
+  <!-- ====================================================
+       PAGE HERO
+  ===================================================== -->
+  <section class="page-hero" aria-labelledby="writing-heading">
+    <div class="container">
+      <p class="t-label page-hero__eyebrow fade-up">Writing</p>
+      <h1 class="t-display fade-up delay-1" id="writing-heading" style="max-width: 680px; margin-block-start: var(--space-sm);">
+        Writing is how I discover what I think.
+      </h1>
+      <p class="t-small fade-up delay-2" style="max-width: 480px; margin-block-start: var(--space-md); font-size: 1rem; line-height: 1.85; color: var(--color-warm-grey);">
+        Essays, opinions, and reflections across technology, philosophy, design, and intentional living. I rarely know the ending before I begin.
+      </p>
+    </div>
+  </section>
+
+  <!-- ====================================================
+       FILTER BAR
+  ===================================================== -->
+  <section class="section--sm" aria-label="Filter articles by category">
+    <div class="container">
+      <div class="filter-bar fade-up" role="group" aria-label="Category filters" id="filter-bar">
+        <button class="filter-btn is-active" data-filter="all"          id="filter-all">All</button>
+        <button class="filter-btn"           data-filter="technology"   id="filter-tech">Technology</button>
+        <button class="filter-btn"           data-filter="philosophy"   id="filter-phil">Philosophy</button>
+        <button class="filter-btn"           data-filter="research"     id="filter-res">Research</button>
+        <button class="filter-btn"           data-filter="identity"     id="filter-id">Identity</button>
+        <button class="filter-btn"           data-filter="design"       id="filter-des">Design</button>
+      </div>
+    </div>
+  </section>
+
+  <!-- ====================================================
+       ARTICLES LIST
+  ===================================================== -->
+  <section class="section--sm" id="articles" aria-label="Articles">
+    <div class="container">
+
+      <!-- 01 -->
+      <article class="article-card fade-up" data-category="technology" id="article-ai-status">
+        <span class="article-card__num" aria-hidden="true">01</span>
+        <div class="article-card__body">
+          <div class="article-card__meta">
+            <span class="t-label article-card__cat" style="color: var(--color-green);">Technology · AI</span>
+            <span class="article-card__sep" aria-hidden="true"></span>
+            <span class="t-label t-muted">8 min read</span>
+          </div>
+          <h2 class="article-card__title">My AI Status</h2>
+          <p class="article-card__excerpt">How AI changes over time. How users shape AI. What does your AI sound like? Does your AI mirror you back to yourself? My honest account of a relationship that keeps evolving.</p>
+        </div>
+        <div class="article-card__aside">
+          <span class="status status--concept">Draft</span>
+        </div>
+      </article>
+
+      <!-- 02 -->
+      <article class="article-card fade-up delay-1" data-category="technology" id="article-prog-langs">
+        <span class="article-card__num" aria-hidden="true">02</span>
+        <div class="article-card__body">
+          <div class="article-card__meta">
+            <span class="t-label" style="color: var(--color-green);">Computer Science · Opinion</span>
+            <span class="article-card__sep" aria-hidden="true"></span>
+            <span class="t-label t-muted">6 min read</span>
+          </div>
+          <h2 class="article-card__title">Programming Languages as Personalities</h2>
+          <p class="article-card__excerpt">Every language carries a worldview. A philosophy about what matters most in the act of making software. Python is pragmatic. Haskell is principled. JavaScript is complicated. What does yours say about you?</p>
+        </div>
+        <div class="article-card__aside">
+          <span class="status status--concept">Draft</span>
+        </div>
+      </article>
+
+      <!-- 03 -->
+      <article class="article-card fade-up delay-2" data-category="research philosophy" id="article-research-papers">
+        <span class="article-card__num" aria-hidden="true">03</span>
+        <div class="article-card__body">
+          <div class="article-card__meta">
+            <span class="t-label" style="color: var(--color-green);">Research · Philosophy</span>
+            <span class="article-card__sep" aria-hidden="true"></span>
+            <span class="t-label t-muted">5 min read</span>
+          </div>
+          <h2 class="article-card__title">Why I Read Research Papers</h2>
+          <p class="article-card__excerpt">On the value of primary sources, the discipline of reading densely, and why going to the original changes how you think about everything that cites it.</p>
+        </div>
+        <div class="article-card__aside">
+          <span class="status status--concept">Draft</span>
+        </div>
+      </article>
+
+      <!-- 04 -->
+      <article class="article-card fade-up" data-category="philosophy" id="article-boxing">
+        <span class="article-card__num" aria-hidden="true">04</span>
+        <div class="article-card__body">
+          <div class="article-card__meta">
+            <span class="t-label" style="color: var(--color-green);">Philosophy · Personal Essay</span>
+            <span class="article-card__sep" aria-hidden="true"></span>
+            <span class="t-label t-muted">7 min read</span>
+          </div>
+          <h2 class="article-card__title">Boxing is Violent Chess</h2>
+          <p class="article-card__excerpt">Pattern recognition. Strategy under pressure. The discipline of reading an opponent two moves ahead. Why a sport taught me more about systems thinking than any textbook has.</p>
+        </div>
+        <div class="article-card__aside">
+          <span class="status status--concept">Draft</span>
+        </div>
+      </article>
+
+      <!-- 05 -->
+      <article class="article-card fade-up delay-1" data-category="philosophy" id="article-libraries">
+        <span class="article-card__num" aria-hidden="true">05</span>
+        <div class="article-card__body">
+          <div class="article-card__meta">
+            <span class="t-label" style="color: var(--color-green);">Philosophy · Personal Essay</span>
+            <span class="article-card__sep" aria-hidden="true"></span>
+            <span class="t-label t-muted">4 min read</span>
+          </div>
+          <h2 class="article-card__title">Libraries Are Sanctuaries</h2>
+          <p class="article-card__excerpt">On the spiritual and intellectual weight of physical libraries. The silence. The smell of paper. The presence of every book you haven't read yet. A meditation on what it means to be surrounded by human knowledge.</p>
+        </div>
+        <div class="article-card__aside">
+          <span class="status status--concept">Draft</span>
+        </div>
+      </article>
+
+      <!-- 06 -->
+      <article class="article-card fade-up delay-2" data-category="design" id="article-reviews">
+        <span class="article-card__num" aria-hidden="true">06</span>
+        <div class="article-card__body">
+          <div class="article-card__meta">
+            <span class="t-label" style="color: var(--color-green);">Design · Opinion</span>
+            <span class="article-card__sep" aria-hidden="true"></span>
+            <span class="t-label t-muted">5 min read</span>
+          </div>
+          <h2 class="article-card__title">Reviews Should Explain Risk</h2>
+          <p class="article-card__excerpt">A good review should answer: what are you risking? What are you buying? Who is this actually for? Most reviews tell you whether something is good. The best ones tell you whether it is good for you.</p>
+        </div>
+        <div class="article-card__aside">
+          <span class="status status--concept">Draft</span>
+        </div>
+      </article>
+
+      <!-- 07 -->
+      <article class="article-card fade-up" data-category="identity" id="article-soft-gal">
+        <span class="article-card__num" aria-hidden="true">07</span>
+        <div class="article-card__body">
+          <div class="article-card__meta">
+            <span class="t-label" style="color: var(--color-green);">Identity · Editorial</span>
+            <span class="article-card__sep" aria-hidden="true"></span>
+            <span class="t-label t-muted">10 min read</span>
+          </div>
+          <h2 class="article-card__title">The Soft Gal Era Manifesto</h2>
+          <p class="article-card__excerpt">Softness is not weakness. Preparation is not paranoia. Beauty and intelligence are compatible. Calm can be powerful. A framework for identity built on resourcefulness, discernment, fearlessness, and self-possession.</p>
+        </div>
+        <div class="article-card__aside">
+          <span class="status status--concept">Draft</span>
+        </div>
+      </article>
+
+      <!-- 08 -->
+      <article class="article-card fade-up delay-1" data-category="philosophy" id="article-philosophy">
+        <span class="article-card__num" aria-hidden="true">08</span>
+        <div class="article-card__body">
+          <div class="article-card__meta">
+            <span class="t-label" style="color: var(--color-green);">Philosophy · Personal Essay</span>
+            <span class="article-card__sep" aria-hidden="true"></span>
+            <span class="t-label t-muted">6 min read</span>
+          </div>
+          <h2 class="article-card__title">What Philosophy Changed</h2>
+          <p class="article-card__excerpt">Before philosophy, I thought I was asking new questions. After philosophy, I realised I was rediscovering old ones — and that was not a disappointment. It was a relief. Someone had been here before me.</p>
+        </div>
+        <div class="article-card__aside">
+          <span class="status status--concept">Draft</span>
+        </div>
+      </article>
+
+    </div>
+  </section>
+
+  <!-- ====================================================
+       WRITING PHILOSOPHY STRIP
+  ===================================================== -->
+  <section class="section--sm" aria-label="Writing philosophy">
+    <div class="container--text">
+      <div class="pull-quote fade-up">
+        <span class="pull-quote__mark" aria-hidden="true">"</span>
+        <p class="pull-quote__text">Writing is how I discover what I think. I rarely know the ending before I begin.</p>
+        <p class="pull-quote__attribution">— Faith Ndegwa</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ====================================================
+       FOOTER
+  ===================================================== -->
+  <footer class="footer" role="contentinfo">
+    <div class="container">
+      <div class="footer__inner">
+        <span class="footer__brand">Faith Ndegwa</span>
+        <nav class="footer__nav" aria-label="Footer navigation">
+          <a href="about.html"    class="footer__nav-link">About</a>
+          <a href="projects.html" class="footer__nav-link">Projects</a>
+          <a href="writing.html"  class="footer__nav-link">Writing</a>
+          <a href="now.html"      class="footer__nav-link">Now</a>
+          <a href="quotes.html"   class="footer__nav-link">Quotes</a>
+          <a href="contact.html"  class="footer__nav-link">Contact</a>
+        </nav>
+        <span class="footer__copy">© 2026 Faith Ndegwa</span>
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+  <script>
+    // Category filter — client-side, no library needed
+    (function () {
+      const bar      = document.getElementById('filter-bar');
+      const articles = Array.from(document.querySelectorAll('.article-card[data-category]'));
+      if (!bar) return;
+
+      bar.addEventListener('click', e => {
+        const btn = e.target.closest('.filter-btn');
+        if (!btn) return;
+
+        bar.querySelectorAll('.filter-btn').forEach(b => b.classList.remove('is-active'));
+        btn.classList.add('is-active');
+
+        const filter = btn.dataset.filter;
+        articles.forEach(card => {
+          const cats = card.dataset.category || '';
+          const show = filter === 'all' || cats.split(' ').includes(filter);
+          card.style.display = show ? '' : 'none';
+        });
+      });
+    })();
+  </script>
+</body>
+</html>
